@@ -3,7 +3,7 @@
   <title>RecallRadar — Vehicles Recalls</title>
   <link>https://getalysis.github.io/RecallRadar</link>
   <description>Latest Vehicles recalls from official US government sources.</description>
-  <lastBuildDate>Sun, 22 Nov 2026 17:11:37 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 23 Nov 2026 21:29:04 GMT</lastBuildDate>
   
   <item>
     <title>2026 Toyota Tundra — ENGINE AND ENGINE COOLING:ENGINE:HARD PARTS INTERNAL/MECHANICAL</title>
@@ -60,5 +60,12 @@
     <guid isPermaLink="false">nhtsa-26V514000-toyota-Tacoma-2025</guid>
     <pubDate>Thu, 06 Aug 2026 00:00:00 GMT</pubDate>
     <description>Toyota Motor Engineering &amp; Manufacturing (Toyota) is recalling certain 2024 Tacoma Hybrid and 2024-2025 Tacoma vehicles. The metal flange on the front and rear shock absorbers may corrode and fail, resulting in detachment of the external oil reservoir.</description>
+  </item>
+  <item>
+    <title>2026 Honda Rebel 300 — STEERING: STEERING WHEEL/HANDLE BAR</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V500000</link>
+    <guid isPermaLink="false">nhtsa-26V500000-honda-Rebel 300-2026</guid>
+    <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
+    <description>Honda (American Honda Motor Co.) is recalling certain 2017-2023, 2025 CMX500, 2017-2023, 2025-2026 CMX300, and 2025 Honda SCL500 motorcycles. The handlebar lock screw may loosen and detach.</description>
   </item>
 </channel></rss>
