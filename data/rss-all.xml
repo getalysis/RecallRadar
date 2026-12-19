@@ -3,7 +3,7 @@
   <title>RecallRadar — All Recalls</title>
   <link>https://getalysis.github.io/RecallRadar</link>
   <description>Latest All recalls from official US government sources.</description>
-  <lastBuildDate>Fri, 18 Dec 2026 15:48:25 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 15:02:04 GMT</lastBuildDate>
   
   <item>
     <title>American Play Recalls Vuly Play Children’s Playground Equipment Due to Risk of Serious Injury from Fall Hazard</title>
@@ -133,6 +133,20 @@
     <guid isPermaLink="false">cpsc-11115</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <description>This recall involves IMSGVIFO Roll-Up Bamboo Blinds, model ZL-TH001. The blinds come in bamboo color and measure 72 inches long and 35 inches wide. The blinds consist of narrow horizontal woven bamboo slats, a top mounting rail and cords used to raise and lower the blinds. The blinds do not have any labels. </description>
+  </item>
+  <item>
+    <title>2026 Honda NC750X — ELECTRICAL SYSTEM:ALTERNATOR/GENERATOR/REGULATOR</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V819000</link>
+    <guid isPermaLink="false">nhtsa-26V819000-honda-NC750X-2026</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Honda (American Honda Motor Co.) is recalling certain 2024-2026 NC750X motorcycles. An improperly crimped wiring connector in the alternating current generator (ACG) stator may overheat, causing an electrical short circuit.</description>
+  </item>
+  <item>
+    <title>2025 Honda NC750X — ELECTRICAL SYSTEM:ALTERNATOR/GENERATOR/REGULATOR</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V819000</link>
+    <guid isPermaLink="false">nhtsa-26V819000-honda-NC750X-2025</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Honda (American Honda Motor Co.) is recalling certain 2024-2026 NC750X motorcycles. An improperly crimped wiring connector in the alternating current generator (ACG) stator may overheat, causing an electrical short circuit.</description>
   </item>
   <item>
     <title>Alliance Sports Group Recalls HALO Power Banks Due to Risk of Serious Injury or Death from Fire or Burn Hazards</title>
@@ -416,19 +430,5 @@ Recalled models include the Bestway Power Steel, Steel Pro, Steel Pro MAX, APX 3
     <guid isPermaLink="false">fda-drugs-Z-0586-2027</guid>
     <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     <description>Ophthalmic blades may contain an open seal  compromising sterility assurance.</description>
-  </item>
-  <item>
-    <title>GLP Centrifuge Module For use with GLP systems Track, List Numbers 06Q03-01 and 06Q03-51</title>
-    <link>https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts</link>
-    <guid isPermaLink="false">fda-drugs-Z-0570-2027</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <description>Certain GLP Centrifuge Modules containing a GLP Centrifuge updated to use R-290 (refrigerant-grade propane), were placed into service without the required CM Upgrade Kit for Coolant (ventilation system kit). Without the kit, if a propane leak occurs, propane could accumulate within the centrifuge enclosure near energized electrical components, creating a potential fire or explosion hazard. The issue is limited to modules with serial numbers below M20A011000 that were powered on without the upgra</description>
-  </item>
-  <item>
-    <title>Generic Name: EF1  Generic Name: Wire, 2.0 x 450mm, Olive, Drill tip  Model/Catalog Number: DNE-6000-201  Software Version: NA  Product Desc</title>
-    <link>https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts</link>
-    <guid isPermaLink="false">fda-drugs-Z-0591-2027</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <description>Due to a manufacturing issue where the wire tip may break off during implantation.</description>
   </item>
 </channel></rss>
