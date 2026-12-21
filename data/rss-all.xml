@@ -3,7 +3,7 @@
   <title>RecallRadar — All Recalls</title>
   <link>https://getalysis.github.io/RecallRadar</link>
   <description>Latest All recalls from official US government sources.</description>
-  <lastBuildDate>Sun, 20 Dec 2026 15:16:41 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 19:14:28 GMT</lastBuildDate>
   
   <item>
     <title>American Play Recalls Vuly Play Children’s Playground Equipment Due to Risk of Serious Injury from Fall Hazard</title>
@@ -142,6 +142,13 @@
     <description>Honda (American Honda Motor Co.) is recalling certain 2024-2026 NC750X motorcycles. An improperly crimped wiring connector in the alternating current generator (ACG) stator may overheat, causing an electrical short circuit.</description>
   </item>
   <item>
+    <title>2025 Honda NC750X — ELECTRICAL SYSTEM:ALTERNATOR/GENERATOR/REGULATOR</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V819000</link>
+    <guid isPermaLink="false">nhtsa-26V819000-honda-NC750X-2025</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Honda (American Honda Motor Co.) is recalling certain 2024-2026 NC750X motorcycles. An improperly crimped wiring connector in the alternating current generator (ACG) stator may overheat, causing an electrical short circuit.</description>
+  </item>
+  <item>
     <title>Alliance Sports Group Recalls HALO Power Banks Due to Risk of Serious Injury or Death from Fire or Burn Hazards</title>
     <link>https://cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards</link>
     <guid isPermaLink="false">cpsc-11092</guid>
@@ -248,6 +255,13 @@ Recalled models include the Bestway Power Steel, Steel Pro, Steel Pro MAX, APX 3
     <guid isPermaLink="false">cpsc-11098</guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <description>This recall involves certain model year 2026 and 2027 Trek Marlin 4, 5, 6, and 7 bicycles. The bicycles come in multiple colors. “Trek” is printed on the downtube and “Marlin” is printed on the top tube of the bicycles. To determine if your bicycle is included in this recall, enter the bicycle serial number in the look-up tool at www.trekbikes.com/us/en_US/marlin-recall-inquiry/. The bicycle’s serial number begins with WTU and is located on the bottom bracket near the crankset, underneath the bi</description>
+  </item>
+  <item>
+    <title>2025 Ram 1500 — ELECTRONIC STABILITY CONTROL (ESC)</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V807000</link>
+    <guid isPermaLink="false">nhtsa-26V807000-ram-1500-2025</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Chrysler (FCA US, LLC) is recalling certain 2025 Ram 1500 vehicles. The electronic brake booster spindle arm may break, which can cause a loss of electronic stability control. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 126, &quot;Electronic Stability Control Systems.&quot;</description>
   </item>
   <item>
     <title>Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup UPC 850036694694</title>
@@ -416,19 +430,5 @@ Recalled models include the Bestway Power Steel, Steel Pro, Steel Pro MAX, APX 3
     <guid isPermaLink="false">fda-drugs-Z-0580-2027</guid>
     <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     <description>Due to updating warning in the Intraocular Lens (IOL) injection system Instructions for Use (IFU).</description>
-  </item>
-  <item>
-    <title>Beaver Lamellar Blade, sharp all around  REF: BEAVER6700</title>
-    <link>https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts</link>
-    <guid isPermaLink="false">fda-drugs-Z-0586-2027</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <description>Ophthalmic blades may contain an open seal  compromising sterility assurance.</description>
-  </item>
-  <item>
-    <title>GLP Centrifuge Module For use with GLP systems Track, List Numbers 06Q03-01 and 06Q03-51</title>
-    <link>https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts</link>
-    <guid isPermaLink="false">fda-drugs-Z-0570-2027</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-    <description>Certain GLP Centrifuge Modules containing a GLP Centrifuge updated to use R-290 (refrigerant-grade propane), were placed into service without the required CM Upgrade Kit for Coolant (ventilation system kit). Without the kit, if a propane leak occurs, propane could accumulate within the centrifuge enclosure near energized electrical components, creating a potential fire or explosion hazard. The issue is limited to modules with serial numbers below M20A011000 that were powered on without the upgra</description>
   </item>
 </channel></rss>
