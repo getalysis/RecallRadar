@@ -3,12 +3,19 @@
   <title>RecallRadar — Vehicles Recalls</title>
   <link>https://getalysis.github.io/RecallRadar</link>
   <description>Latest Vehicles recalls from official US government sources.</description>
-  <lastBuildDate>Wed, 23 Dec 2026 16:41:09 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 16:34:16 GMT</lastBuildDate>
   
   <item>
     <title>2026 Honda NC750X — ELECTRICAL SYSTEM:ALTERNATOR/GENERATOR/REGULATOR</title>
     <link>https://www.nhtsa.gov/recalls?nhtsaId=26V819000</link>
     <guid isPermaLink="false">nhtsa-26V819000-honda-NC750X-2026</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Honda (American Honda Motor Co.) is recalling certain 2024-2026 NC750X motorcycles. An improperly crimped wiring connector in the alternating current generator (ACG) stator may overheat, causing an electrical short circuit.</description>
+  </item>
+  <item>
+    <title>2025 Honda NC750X — ELECTRICAL SYSTEM:ALTERNATOR/GENERATOR/REGULATOR</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V819000</link>
+    <guid isPermaLink="false">nhtsa-26V819000-honda-NC750X-2025</guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <description>Honda (American Honda Motor Co.) is recalling certain 2024-2026 NC750X motorcycles. An improperly crimped wiring connector in the alternating current generator (ACG) stator may overheat, causing an electrical short circuit.</description>
   </item>
@@ -25,6 +32,13 @@
     <guid isPermaLink="false">nhtsa-26V750000-toyota-Tundra-2025</guid>
     <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
     <description>Toyota Motor Engineering &amp; Manufacturing (Toyota) is recalling certain 2022-2023 and 2025-2026 Tundra vehicles. One of the engine camshafts may have been manufactured incorrectly, allowing cracks to develop that can cause the camshaft to snap, possibly leading to an engine stall and loss of drive power.</description>
+  </item>
+  <item>
+    <title>2025 Honda Pilot — STEERING:ELECTRIC POWER ASSIST SYSTEM</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V721000</link>
+    <guid isPermaLink="false">nhtsa-26V721000-honda-Pilot-2025</guid>
+    <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Honda (American Honda Motor Co.) is recalling certain 2021-2025 Acura TLX, 2022-2024 Acura MDX, and 2023-2025 Pilot vehicles. The software for the electric power steering (EPS) assist may cause the EPS system to enter a failsafe mode, resulting in a loss of power steering assist.</description>
   </item>
   <item>
     <title>2026 Toyota Grand Highlander — STEERING:LINKAGES:KNUCKLE:SPINDLE:ARM</title>
