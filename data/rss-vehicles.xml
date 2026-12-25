@@ -3,8 +3,29 @@
   <title>RecallRadar — Vehicles Recalls</title>
   <link>https://getalysis.github.io/RecallRadar</link>
   <description>Latest Vehicles recalls from official US government sources.</description>
-  <lastBuildDate>Thu, 24 Dec 2026 16:34:16 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 16:43:43 GMT</lastBuildDate>
   
+  <item>
+    <title>2025 Bmw CE 02 — EQUIPMENT:OTHER:LABELS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V827000</link>
+    <guid isPermaLink="false">nhtsa-26V827000-bmw-CE 02-2025</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <description>BMW of North America, LLC (BMW) is recalling certain 2024-2025 CE 02 motorcycles. The lettering on the brake fluid reservoir and the tire labels may be too small. As such, these motorcycles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 120, &quot;Wheels and Rims - Other Than Passenger Cars,&quot; and number 122, &quot;Motorcycle Brake Systems.&quot;</description>
+  </item>
+  <item>
+    <title>2026 Nissan Rogue — STRUCTURE:INTERIOR PANELS:DASHBOARD</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V823000</link>
+    <guid isPermaLink="false">nhtsa-26V823000-nissan-Rogue-2026</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Nissan North America, Inc. (Nissan) is recalling certain 2026 Rogue vehicles. The driver-side instrument panel may be insufficiently secured, which can lead to an improper driver-side air bag deployment. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, &quot;Occupant Crash Protection.&quot;</description>
+  </item>
+  <item>
+    <title>2026 Hyundai Palisade — SUSPENSION:REAR</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V825000</link>
+    <guid isPermaLink="false">nhtsa-26V825000-hyundai-Palisade-2026</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Hyundai Motor America (Hyundai) is recalling certain 2026 Hyundai Palisade Hybrid, Hyundai Palisade, 2026-2027 Genesis GV60, 2027 Genesis GV60 Magma, and Hyundai Ioniq 6 N vehicles. Due to a manufacturing error, the rear lower control arms may crack and fracture, which can result in a loss of vehicle handling and control.</description>
+  </item>
   <item>
     <title>2026 Honda NC750X — ELECTRICAL SYSTEM:ALTERNATOR/GENERATOR/REGULATOR</title>
     <link>https://www.nhtsa.gov/recalls?nhtsaId=26V819000</link>
@@ -18,6 +39,90 @@
     <guid isPermaLink="false">nhtsa-26V819000-honda-NC750X-2025</guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <description>Honda (American Honda Motor Co.) is recalling certain 2024-2026 NC750X motorcycles. An improperly crimped wiring connector in the alternating current generator (ACG) stator may overheat, causing an electrical short circuit.</description>
+  </item>
+  <item>
+    <title>2025 Ram 1500 — ELECTRONIC STABILITY CONTROL (ESC)</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V807000</link>
+    <guid isPermaLink="false">nhtsa-26V807000-ram-1500-2025</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Chrysler (FCA US, LLC) is recalling certain 2025 Ram 1500 vehicles. The electronic brake booster spindle arm may break, which can cause a loss of electronic stability control. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 126, &quot;Electronic Stability Control Systems.&quot;</description>
+  </item>
+  <item>
+    <title>2026 Ford Escape — FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V776000</link>
+    <guid isPermaLink="false">nhtsa-26V776000-ford-Escape-2026</guid>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2025-2026 Bronco Sport and Escape vehicles. The high-pressure fuel pump (HPFP) mounting bolt may have been tightened improperly, which can allow the pump to loosen and leak fuel.</description>
+  </item>
+  <item>
+    <title>2026 Ford Explorer — EXTERIOR LIGHTING:HEADLIGHTS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V774000</link>
+    <guid isPermaLink="false">nhtsa-26V774000-ford-Explorer-2026</guid>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2026-2027 Explorer vehicles. The left-side low beam headlight may become inoperative. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, &quot;Lamps, Reflective Devices, and Associated Equipment.&quot;</description>
+  </item>
+  <item>
+    <title>2026 Ford Explorer — ENGINE AND ENGINE COOLING:ENGINE:HARD PARTS INTERNAL/MECHANICAL</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V781000</link>
+    <guid isPermaLink="false">nhtsa-26V781000-ford-Explorer-2026</guid>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2020-2027 Explorer and 2023-2027 Transit vehicles. A connecting rod may fracture and breach the engine block, allowing engine oil to leak onto hot engine surfaces.</description>
+  </item>
+  <item>
+    <title>2026 Ford Transit — ENGINE AND ENGINE COOLING:ENGINE:HARD PARTS INTERNAL/MECHANICAL</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V781000</link>
+    <guid isPermaLink="false">nhtsa-26V781000-ford-Transit-2026</guid>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2020-2027 Explorer and 2023-2027 Transit vehicles. A connecting rod may fracture and breach the engine block, allowing engine oil to leak onto hot engine surfaces.</description>
+  </item>
+  <item>
+    <title>2026 Ford Bronco Sport — FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V776000</link>
+    <guid isPermaLink="false">nhtsa-26V776000-ford-Bronco Sport-2026</guid>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2025-2026 Bronco Sport and Escape vehicles. The high-pressure fuel pump (HPFP) mounting bolt may have been tightened improperly, which can allow the pump to loosen and leak fuel.</description>
+  </item>
+  <item>
+    <title>2025 Ford Escape — FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V776000</link>
+    <guid isPermaLink="false">nhtsa-26V776000-ford-Escape-2025</guid>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2025-2026 Bronco Sport and Escape vehicles. The high-pressure fuel pump (HPFP) mounting bolt may have been tightened improperly, which can allow the pump to loosen and leak fuel.</description>
+  </item>
+  <item>
+    <title>2025 Ford Explorer — ENGINE AND ENGINE COOLING:ENGINE:HARD PARTS INTERNAL/MECHANICAL</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V781000</link>
+    <guid isPermaLink="false">nhtsa-26V781000-ford-Explorer-2025</guid>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2020-2027 Explorer and 2023-2027 Transit vehicles. A connecting rod may fracture and breach the engine block, allowing engine oil to leak onto hot engine surfaces.</description>
+  </item>
+  <item>
+    <title>2025 Ford Transit — ENGINE AND ENGINE COOLING:ENGINE:HARD PARTS INTERNAL/MECHANICAL</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V781000</link>
+    <guid isPermaLink="false">nhtsa-26V781000-ford-Transit-2025</guid>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2020-2027 Explorer and 2023-2027 Transit vehicles. A connecting rod may fracture and breach the engine block, allowing engine oil to leak onto hot engine surfaces.</description>
+  </item>
+  <item>
+    <title>2025 Ford Bronco Sport — FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V776000</link>
+    <guid isPermaLink="false">nhtsa-26V776000-ford-Bronco Sport-2025</guid>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2025-2026 Bronco Sport and Escape vehicles. The high-pressure fuel pump (HPFP) mounting bolt may have been tightened improperly, which can allow the pump to loosen and leak fuel.</description>
+  </item>
+  <item>
+    <title>2026 Jeep Compass — ENGINE AND ENGINE COOLING:ENGINE:ENGINE CONTROL MODULE (ECU/ECM):SOFTWARE</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V772000</link>
+    <guid isPermaLink="false">nhtsa-26V772000-jeep-Compass-2026</guid>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Chrysler (FCA US LLC) is recalling certain 2023-2027 Jeep Compass vehicles. The engine control module software may improperly allow the vehicle speed to exceed the tire speed rating, which can result in unexpected tire failure.</description>
+  </item>
+  <item>
+    <title>2025 Jeep Compass — ENGINE AND ENGINE COOLING:ENGINE:ENGINE CONTROL MODULE (ECU/ECM):SOFTWARE</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V772000</link>
+    <guid isPermaLink="false">nhtsa-26V772000-jeep-Compass-2025</guid>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Chrysler (FCA US LLC) is recalling certain 2023-2027 Jeep Compass vehicles. The engine control module software may improperly allow the vehicle speed to exceed the tire speed rating, which can result in unexpected tire failure.</description>
   </item>
   <item>
     <title>2026 Toyota Tundra — ENGINE AND ENGINE COOLING:ENGINE:HARD PARTS INTERNAL/MECHANICAL</title>
@@ -34,11 +139,200 @@
     <description>Toyota Motor Engineering &amp; Manufacturing (Toyota) is recalling certain 2022-2023 and 2025-2026 Tundra vehicles. One of the engine camshafts may have been manufactured incorrectly, allowing cracks to develop that can cause the camshaft to snap, possibly leading to an engine stall and loss of drive power.</description>
   </item>
   <item>
+    <title>2026 Ford Explorer — INTERIOR LIGHTING</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V726000</link>
+    <guid isPermaLink="false">nhtsa-26V726000-ford-Explorer-2026</guid>
+    <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2026-2027 Explorer Police Interceptor vehicles. A phantom &quot;Global On&quot; command in the overhead console may illuminate the map lights and prevent them from being turned off. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) Number 101, &quot;Controls and Displays.&quot;</description>
+  </item>
+  <item>
+    <title>2026 Ford Transit — ELECTRICAL SYSTEM:BODY CONTROL MODULE:SOFTWARE</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V727000</link>
+    <guid isPermaLink="false">nhtsa-26V727000-ford-Transit-2026</guid>
+    <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2026 Transit vehicles. A software error in the body control module C (BCMC) may cause the module to freeze, shutting off certain features such as interior lighting and trailer lights. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, &quot;Lamps, Reflective Devices, and Associated Equipment.&quot;</description>
+  </item>
+  <item>
+    <title>2026 Ford Bronco — VISIBILITY:WINDSHIELD WIPER/WASHER</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V725000</link>
+    <guid isPermaLink="false">nhtsa-26V725000-ford-Bronco-2026</guid>
+    <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2026 Bronco vehicles. A wiper arm nut on the driver-side may loosen, causing the windshield wipers to detach.</description>
+  </item>
+  <item>
     <title>2025 Honda Pilot — STEERING:ELECTRIC POWER ASSIST SYSTEM</title>
     <link>https://www.nhtsa.gov/recalls?nhtsaId=26V721000</link>
     <guid isPermaLink="false">nhtsa-26V721000-honda-Pilot-2025</guid>
     <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
     <description>Honda (American Honda Motor Co.) is recalling certain 2021-2025 Acura TLX, 2022-2024 Acura MDX, and 2023-2025 Pilot vehicles. The software for the electric power steering (EPS) assist may cause the EPS system to enter a failsafe mode, resulting in a loss of power steering assist.</description>
+  </item>
+  <item>
+    <title>2026 Chevrolet Express — STEERING</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V718000</link>
+    <guid isPermaLink="false">nhtsa-26V718000-chevrolet-Express-2026</guid>
+    <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+    <description>General Motors, LLC (GM) is recalling certain 2025-2026 Chevrolet Express and GMC Savana vehicles. The steering gear assembly may have a nut that was not properly tightened.</description>
+  </item>
+  <item>
+    <title>2025 Chevrolet Express — STEERING</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V718000</link>
+    <guid isPermaLink="false">nhtsa-26V718000-chevrolet-Express-2025</guid>
+    <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+    <description>General Motors, LLC (GM) is recalling certain 2025-2026 Chevrolet Express and GMC Savana vehicles. The steering gear assembly may have a nut that was not properly tightened.</description>
+  </item>
+  <item>
+    <title>2026 Gmc Savana — STEERING</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V718000</link>
+    <guid isPermaLink="false">nhtsa-26V718000-gmc-Savana-2026</guid>
+    <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+    <description>General Motors, LLC (GM) is recalling certain 2025-2026 Chevrolet Express and GMC Savana vehicles. The steering gear assembly may have a nut that was not properly tightened.</description>
+  </item>
+  <item>
+    <title>2025 Gmc Savana — STEERING</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V718000</link>
+    <guid isPermaLink="false">nhtsa-26V718000-gmc-Savana-2025</guid>
+    <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+    <description>General Motors, LLC (GM) is recalling certain 2025-2026 Chevrolet Express and GMC Savana vehicles. The steering gear assembly may have a nut that was not properly tightened.</description>
+  </item>
+  <item>
+    <title>2026 Chevrolet Traverse — SEATS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V696000</link>
+    <guid isPermaLink="false">nhtsa-26V696000-chevrolet-Traverse-2026</guid>
+    <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+    <description>General Motors, LLC (GM) is recalling certain 2026 Chevrolet Traverse, and GMC Acadia vehicles. The driver or front passenger seat may not have sufficient welds where the seat back recliner pivot mechanism attaches to a bracket on the seat frame.</description>
+  </item>
+  <item>
+    <title>2026 Hyundai Elantra — WHEELS:LUGS/NUTS/BOLTS/STUDS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V693000</link>
+    <guid isPermaLink="false">nhtsa-26V693000-hyundai-Elantra-2026</guid>
+    <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Hyundai Motor America (Hyundai) is recalling certain 2026 Venue, Elantra N, Elantra Hybrid, and Elantra vehicles. The wheel lug nuts may loosen and allow the wheel to detach.</description>
+  </item>
+  <item>
+    <title>2026 Hyundai Venue — WHEELS:LUGS/NUTS/BOLTS/STUDS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V693000</link>
+    <guid isPermaLink="false">nhtsa-26V693000-hyundai-Venue-2026</guid>
+    <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Hyundai Motor America (Hyundai) is recalling certain 2026 Venue, Elantra N, Elantra Hybrid, and Elantra vehicles. The wheel lug nuts may loosen and allow the wheel to detach.</description>
+  </item>
+  <item>
+    <title>2026 Hyundai Elantra N — WHEELS:LUGS/NUTS/BOLTS/STUDS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V693000</link>
+    <guid isPermaLink="false">nhtsa-26V693000-hyundai-Elantra N-2026</guid>
+    <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Hyundai Motor America (Hyundai) is recalling certain 2026 Venue, Elantra N, Elantra Hybrid, and Elantra vehicles. The wheel lug nuts may loosen and allow the wheel to detach.</description>
+  </item>
+  <item>
+    <title>2026 Gmc Acadia — SEATS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V696000</link>
+    <guid isPermaLink="false">nhtsa-26V696000-gmc-Acadia-2026</guid>
+    <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+    <description>General Motors, LLC (GM) is recalling certain 2026 Chevrolet Traverse, and GMC Acadia vehicles. The driver or front passenger seat may not have sufficient welds where the seat back recliner pivot mechanism attaches to a bracket on the seat frame.</description>
+  </item>
+  <item>
+    <title>2026 Ford F-150 — STRUCTURE:BODY:TAILGATE:HINGE AND ATTACHMENTS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V689000</link>
+    <guid isPermaLink="false">nhtsa-26V689000-ford-F-150-2026</guid>
+    <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2026-2027 F-150, 2026 F-250 SD, F-350 SD, and F-450 SD vehicles. The left-side tailgate cable may fail under certain heavy load conditions.</description>
+  </item>
+  <item>
+    <title>2026 Hyundai Elantra — SUSPENSION:FRONT:MACPHERSON STRUT</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V692000</link>
+    <guid isPermaLink="false">nhtsa-26V692000-hyundai-Elantra-2026</guid>
+    <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Hyundai Motor America (Hyundai) is recalling certain 2026 Tucson Hybrid and Elantra vehicles. The front strut assembly fasteners may not be tightened properly, which can result in a loss of vehicle steering control.</description>
+  </item>
+  <item>
+    <title>2026 Subaru Forester — SUSPENSION:FRONT:CONTROL ARM:LOWER BALL JOINT</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V685000</link>
+    <guid isPermaLink="false">nhtsa-26V685000-subaru-Forester-2026</guid>
+    <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Subaru of America, Inc. (Subaru) is recalling certain 2026 Crosstrek and Forester vehicles. The castle nut on the left-front lower control arm ball joint may be improperly fastened, which can lead to the ball joint separating from the lower control arm.</description>
+  </item>
+  <item>
+    <title>2026 Subaru Crosstrek — SUSPENSION:FRONT:CONTROL ARM:LOWER BALL JOINT</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V685000</link>
+    <guid isPermaLink="false">nhtsa-26V685000-subaru-Crosstrek-2026</guid>
+    <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Subaru of America, Inc. (Subaru) is recalling certain 2026 Crosstrek and Forester vehicles. The castle nut on the left-front lower control arm ball joint may be improperly fastened, which can lead to the ball joint separating from the lower control arm.</description>
+  </item>
+  <item>
+    <title>2026 Ford F-150 — SEATS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V655000</link>
+    <guid isPermaLink="false">nhtsa-26V655000-ford-F-150-2026</guid>
+    <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2025-2027 F-150 vehicles. The front seats may have been improperly secured to the vehicle.</description>
+  </item>
+  <item>
+    <title>2026 Ford F-150 — ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V653000</link>
+    <guid isPermaLink="false">nhtsa-26V653000-ford-F-150-2026</guid>
+    <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2025-2026 F-250 SD, F-350 SD, F-450 SD, F-550 SD, F-600, and 2026 F-150 vehicles. The analog cluster’s tachometer and speedometer may become stuck or move erratically, providing inaccurate readings to the driver. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) Number 101, &quot;Controls and Displays.&quot;</description>
+  </item>
+  <item>
+    <title>2025 Ford F-150 — SEATS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V655000</link>
+    <guid isPermaLink="false">nhtsa-26V655000-ford-F-150-2025</guid>
+    <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2025-2027 F-150 vehicles. The front seats may have been improperly secured to the vehicle.</description>
+  </item>
+  <item>
+    <title>2026 Ram 2500 — ELECTRONIC STABILITY CONTROL (ESC):CONTROL MODULE</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V651000</link>
+    <guid isPermaLink="false">nhtsa-26V651000-ram-2500-2026</guid>
+    <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
+    <description>Chrysler (FCA US, LLC) is recalling certain 2026 Ram 2500 Pickup trucks. The trucks may be equipped with steering column control modules that can cause a loss of electronic stability control. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 126, &quot;Electronic Stability Control Systems.&quot;</description>
+  </item>
+  <item>
+    <title>2026 Volkswagen ID.4 — ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION BATTERY</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V630000</link>
+    <guid isPermaLink="false">nhtsa-26V630000-volkswagen-ID.4-2026</guid>
+    <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Volkswagen Group of America, Inc. (Volkswagen) is recalling certain 2023-2026 ID.4 vehicles. The high voltage battery may fail and lead to a vehicle fire.</description>
+  </item>
+  <item>
+    <title>2025 Volkswagen ID.4 — ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION BATTERY</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V630000</link>
+    <guid isPermaLink="false">nhtsa-26V630000-volkswagen-ID.4-2025</guid>
+    <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Volkswagen Group of America, Inc. (Volkswagen) is recalling certain 2023-2026 ID.4 vehicles. The high voltage battery may fail and lead to a vehicle fire.</description>
+  </item>
+  <item>
+    <title>2026 Ram 1500 — AIR BAGS:SIDE/WINDOW</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V622000</link>
+    <guid isPermaLink="false">nhtsa-26V622000-ram-1500-2026</guid>
+    <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Chrysler (FCA US, LLC) is recalling certain 2026 Ram 1500 vehicles. A connector for the driver and front passenger side air bags may not be secured properly, which can cause the air bags not to deploy as intended. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, &quot;Occupant Crash Protection&quot; and 214, &quot;Side Impact Protection.&quot;</description>
+  </item>
+  <item>
+    <title>2026 Ram 1500 — TIRES:PRESSURE MONITORING AND REGULATING SYSTEMS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V623000</link>
+    <guid isPermaLink="false">nhtsa-26V623000-ram-1500-2026</guid>
+    <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Chrysler (FCA US LLC) is recalling certain 2026 Ram 1500 vehicles. The tire pressure monitoring system sensors may fail to detect low tire pressure and/or fail to illuminate the tire pressure monitoring system (TPMS) warning light as intended. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 138, &quot;Tire Pressure Monitoring System.&quot;</description>
+  </item>
+  <item>
+    <title>2026 Ford Expedition — EXTERIOR LIGHTING:HEADLIGHTS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V606000</link>
+    <guid isPermaLink="false">nhtsa-26V606000-ford-Expedition-2026</guid>
+    <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2025-2027 Expedition, 2026 F-250 SD, F-350 SD, F-450 SD, and F-550 SD vehicles. The headlight assemblies may contain a contaminated LED chip, which can result in a loss of daytime running lights, parking lights, high beams or low beams. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, &quot;Lamps, Reflective Devices, and Associated Equipment.&quot;</description>
+  </item>
+  <item>
+    <title>2026 Ford Ranger — BACK OVER PREVENTION:DISPLAY FUNCTION</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V605000</link>
+    <guid isPermaLink="false">nhtsa-26V605000-ford-Ranger-2026</guid>
+    <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2026 Ranger vehicles equipped with a 10.1-inch center stack screen. The screen may lose power and fail to display the rearview camera image. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, &quot;Rear Visibility.&quot;</description>
+  </item>
+  <item>
+    <title>2025 Ford Expedition — EXTERIOR LIGHTING:HEADLIGHTS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V606000</link>
+    <guid isPermaLink="false">nhtsa-26V606000-ford-Expedition-2025</guid>
+    <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2025-2027 Expedition, 2026 F-250 SD, F-350 SD, F-450 SD, and F-550 SD vehicles. The headlight assemblies may contain a contaminated LED chip, which can result in a loss of daytime running lights, parking lights, high beams or low beams. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, &quot;Lamps, Reflective Devices, and Associated Equipment.&quot;</description>
   </item>
   <item>
     <title>2026 Toyota Grand Highlander — STEERING:LINKAGES:KNUCKLE:SPINDLE:ARM</title>
@@ -48,24 +342,87 @@
     <description>Toyota Motor Engineering &amp; Manufacturing (Toyota) is recalling certain 2026 Lexus TX350, RX350 Hybrid, RX350, RX500 Hybrid, TX500 Hybrid, Toyota Grand Highlander, and Grand Highlander Hybrid vehicles. Due to a manufacturing error, the front steering knuckles may crack and break, which can result in a loss of vehicle steering control.</description>
   </item>
   <item>
-    <title>2026 Toyota 4Runner — EQUIPMENT:OTHER:LABELS</title>
-    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V571000</link>
-    <guid isPermaLink="false">nhtsa-26V571000-toyota-4Runner-2026</guid>
-    <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
-    <description>Toyota Motor Engineering &amp; Manufacturing (Toyota) is recalling certain 2024 Toyota Tacoma Hybrid, 2025 Tundra Hybrid, Tundra, 2026 RAV4 Hybrid, 4Runner i-Force Max Hybrid, and 4Runner vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, &quot;Tire Selection and Rims.&quot;</description>
+    <title>2026 Hyundai Ioniq 9 — SEATS:MID/REAR ASSEMBLY:POWER ADJUST</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V588000</link>
+    <guid isPermaLink="false">nhtsa-26V588000-hyundai-Ioniq 9-2026</guid>
+    <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Hyundai Motor America (Hyundai) is recalling certain 2026 Ioniq 9 vehicles equipped with a Limited, Calligraphy, or Calligraphy Design trim package. The second-row power seats may fail to detect a person. As a result, the seats may continue to move after contacting a person during powered seat functions, such as automatic power fold-and-stow.</description>
   </item>
   <item>
-    <title>2026 Toyota C-HR — ELECTRICAL SYSTEM:PROPULSION SYSTEM</title>
-    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V570000</link>
-    <guid isPermaLink="false">nhtsa-26V570000-toyota-C-HR-2026</guid>
-    <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
-    <description>Toyota Motor Engineering &amp; Manufacturing (Toyota) is recalling certain 2026 C-HR battery electric vehicles. A software programming error may cause the electric drive system battery to become overcharged under certain driving conditions, which can shut down the electric drive system and result in a loss of drive power.</description>
+    <title>2026 Jeep Grand Wagoneer — STRUCTURE:BODY:ROOF AND PILLARS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V584000</link>
+    <guid isPermaLink="false">nhtsa-26V584000-jeep-Grand Wagoneer-2026</guid>
+    <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Chrysler (FCA US, LLC) is recalling certain 2022-2025 Jeep Wagoneer, 2022-2026 Jeep Grand Wagoneer, 2023-2025 Jeep Wagoneer L, and 2023-2026 Jeep Grand Wagoneer L vehicles. The pivot bolts for the roof rack crossbars may not have been tightened properly, allowing them to detach.</description>
   </item>
   <item>
-    <title>2025 Toyota Tundra — EQUIPMENT:OTHER:LABELS</title>
-    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V571000</link>
-    <guid isPermaLink="false">nhtsa-26V571000-toyota-Tundra-2025</guid>
-    <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
-    <description>Toyota Motor Engineering &amp; Manufacturing (Toyota) is recalling certain 2024 Toyota Tacoma Hybrid, 2025 Tundra Hybrid, Tundra, 2026 RAV4 Hybrid, 4Runner i-Force Max Hybrid, and 4Runner vehicles. The load carrying capacity modification label may display inaccurate added weight values. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 110, &quot;Tire Selection and Rims.&quot;</description>
+    <title>2026 Jeep Grand Wagoneer L — STRUCTURE:BODY:ROOF AND PILLARS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V584000</link>
+    <guid isPermaLink="false">nhtsa-26V584000-jeep-Grand Wagoneer L-2026</guid>
+    <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Chrysler (FCA US, LLC) is recalling certain 2022-2025 Jeep Wagoneer, 2022-2026 Jeep Grand Wagoneer, 2023-2025 Jeep Wagoneer L, and 2023-2026 Jeep Grand Wagoneer L vehicles. The pivot bolts for the roof rack crossbars may not have been tightened properly, allowing them to detach.</description>
+  </item>
+  <item>
+    <title>2025 Jeep Grand Wagoneer — STRUCTURE:BODY:ROOF AND PILLARS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V584000</link>
+    <guid isPermaLink="false">nhtsa-26V584000-jeep-Grand Wagoneer-2025</guid>
+    <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Chrysler (FCA US, LLC) is recalling certain 2022-2025 Jeep Wagoneer, 2022-2026 Jeep Grand Wagoneer, 2023-2025 Jeep Wagoneer L, and 2023-2026 Jeep Grand Wagoneer L vehicles. The pivot bolts for the roof rack crossbars may not have been tightened properly, allowing them to detach.</description>
+  </item>
+  <item>
+    <title>2025 Jeep Wagoneer — STRUCTURE:BODY:ROOF AND PILLARS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V584000</link>
+    <guid isPermaLink="false">nhtsa-26V584000-jeep-Wagoneer-2025</guid>
+    <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Chrysler (FCA US, LLC) is recalling certain 2022-2025 Jeep Wagoneer, 2022-2026 Jeep Grand Wagoneer, 2023-2025 Jeep Wagoneer L, and 2023-2026 Jeep Grand Wagoneer L vehicles. The pivot bolts for the roof rack crossbars may not have been tightened properly, allowing them to detach.</description>
+  </item>
+  <item>
+    <title>2025 Jeep Wagoneer L — STRUCTURE:BODY:ROOF AND PILLARS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V584000</link>
+    <guid isPermaLink="false">nhtsa-26V584000-jeep-Wagoneer L-2025</guid>
+    <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Chrysler (FCA US, LLC) is recalling certain 2022-2025 Jeep Wagoneer, 2022-2026 Jeep Grand Wagoneer, 2023-2025 Jeep Wagoneer L, and 2023-2026 Jeep Grand Wagoneer L vehicles. The pivot bolts for the roof rack crossbars may not have been tightened properly, allowing them to detach.</description>
+  </item>
+  <item>
+    <title>2025 Jeep Grand Wagoneer L — STRUCTURE:BODY:ROOF AND PILLARS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V584000</link>
+    <guid isPermaLink="false">nhtsa-26V584000-jeep-Grand Wagoneer L-2025</guid>
+    <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Chrysler (FCA US, LLC) is recalling certain 2022-2025 Jeep Wagoneer, 2022-2026 Jeep Grand Wagoneer, 2023-2025 Jeep Wagoneer L, and 2023-2026 Jeep Grand Wagoneer L vehicles. The pivot bolts for the roof rack crossbars may not have been tightened properly, allowing them to detach.</description>
+  </item>
+  <item>
+    <title>2025 Volkswagen Tiguan — ELECTRICAL SYSTEM:BODY CONTROL MODULE:SOFTWARE</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V587000</link>
+    <guid isPermaLink="false">nhtsa-26V587000-volkswagen-Tiguan-2025</guid>
+    <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Volkswagen Group of America, Inc. (Volkswagen) is recalling certain 2025 Tiguan vehicles. A software error may cause the body control module (BCM) system to reset. This may result in the ignition switching off, resulting in an engine stall.  It can also lead to a loss of certain controls, warning lights, exterior lighting, or failure of the rearview camera system. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 101, &quot;Cont</description>
+  </item>
+  <item>
+    <title>2026 Ford Explorer — AIR BAGS:FRONTAL</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V581000</link>
+    <guid isPermaLink="false">nhtsa-26V581000-ford-Explorer-2026</guid>
+    <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2026 Explorer vehicles. The active vent on the passenger side may not open as intended, preventing the air bag from deploying properly.</description>
+  </item>
+  <item>
+    <title>2026 Ford F-150 — POWER TRAIN:DRIVELINE:DIFFERENTIAL UNIT</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V576000</link>
+    <guid isPermaLink="false">nhtsa-26V576000-ford-F-150-2026</guid>
+    <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2026 F-150 vehicles. Incorrect rear axle tail bearings may have been installed, which can result in rear wheel lock-up or driveshaft separation.</description>
+  </item>
+  <item>
+    <title>2026 Ford F-150 — SUSPENSION:REAR</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V577000</link>
+    <guid isPermaLink="false">nhtsa-26V577000-ford-F-150-2026</guid>
+    <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2026 F-150 vehicles.The stabilizer rod fasteners may not have been tightened properly during manufacturing, which can allow the rod to shift out of position.</description>
+  </item>
+  <item>
+    <title>2026 Ford F-150 — FUEL SYSTEM, GASOLINE:STORAGE:TANK ASSEMBLY:MOUNTING</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V578000</link>
+    <guid isPermaLink="false">nhtsa-26V578000-ford-F-150-2026</guid>
+    <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+    <description>Ford Motor Company (Ford) is recalling certain 2023-2027 F-150 vehicles. The fuel tank may be improperly secured and leak fuel, or detach from the vehicle while driving.</description>
   </item>
 </channel></rss>

@@ -3,7 +3,7 @@
   <title>RecallRadar — All Recalls</title>
   <link>https://getalysis.github.io/RecallRadar</link>
   <description>Latest All recalls from official US government sources.</description>
-  <lastBuildDate>Thu, 24 Dec 2026 16:34:16 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 16:43:43 GMT</lastBuildDate>
   
   <item>
     <title>American Play Recalls Vuly Play Children’s Playground Equipment Due to Risk of Serious Injury from Fall Hazard</title>
@@ -133,6 +133,27 @@
     <guid isPermaLink="false">cpsc-11115</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <description>This recall involves IMSGVIFO Roll-Up Bamboo Blinds, model ZL-TH001. The blinds come in bamboo color and measure 72 inches long and 35 inches wide. The blinds consist of narrow horizontal woven bamboo slats, a top mounting rail and cords used to raise and lower the blinds. The blinds do not have any labels. </description>
+  </item>
+  <item>
+    <title>2025 Bmw CE 02 — EQUIPMENT:OTHER:LABELS</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V827000</link>
+    <guid isPermaLink="false">nhtsa-26V827000-bmw-CE 02-2025</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <description>BMW of North America, LLC (BMW) is recalling certain 2024-2025 CE 02 motorcycles. The lettering on the brake fluid reservoir and the tire labels may be too small. As such, these motorcycles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 120, &quot;Wheels and Rims - Other Than Passenger Cars,&quot; and number 122, &quot;Motorcycle Brake Systems.&quot;</description>
+  </item>
+  <item>
+    <title>2026 Nissan Rogue — STRUCTURE:INTERIOR PANELS:DASHBOARD</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V823000</link>
+    <guid isPermaLink="false">nhtsa-26V823000-nissan-Rogue-2026</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Nissan North America, Inc. (Nissan) is recalling certain 2026 Rogue vehicles. The driver-side instrument panel may be insufficiently secured, which can lead to an improper driver-side air bag deployment. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, &quot;Occupant Crash Protection.&quot;</description>
+  </item>
+  <item>
+    <title>2026 Hyundai Palisade — SUSPENSION:REAR</title>
+    <link>https://www.nhtsa.gov/recalls?nhtsaId=26V825000</link>
+    <guid isPermaLink="false">nhtsa-26V825000-hyundai-Palisade-2026</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Hyundai Motor America (Hyundai) is recalling certain 2026 Hyundai Palisade Hybrid, Hyundai Palisade, 2026-2027 Genesis GV60, 2027 Genesis GV60 Magma, and Hyundai Ioniq 6 N vehicles. Due to a manufacturing error, the rear lower control arms may crack and fracture, which can result in a loss of vehicle handling and control.</description>
   </item>
   <item>
     <title>Yakiniku Marinade Sauce packaged in 1-gal jugs, keep refrigerated.  Affected label declares Ingredient: Sugar, Black Pepper, Garlic Powder, </title>
@@ -404,27 +425,6 @@
     <title>Cephalexin 500mg, capsules, packaged in a) 10-count bottle (NDC 82868-095-10); and b) 30-count bottle (NDC 82868-095-30).; Repackaged from: </title>
     <link>https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts</link>
     <guid isPermaLink="false">fda-drugs-D-0221-2027</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <description>CGMP Deviations</description>
-  </item>
-  <item>
-    <title>Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratories Ltd, Mumbai, India; Distributed by: Bryant Ranch, Burbank,</title>
-    <link>https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts</link>
-    <guid isPermaLink="false">fda-drugs-D-0207-2027</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <description>CGMP Deviations</description>
-  </item>
-  <item>
-    <title>DELFLEX Peritoneal Dialysis Solution with 2.5% Dextrose, Low Magnesium/ Low Calcium and Attached stay&quot;safe Exchange Set, 2,500 mL Single dos</title>
-    <link>https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts</link>
-    <guid isPermaLink="false">fda-drugs-D-0199-2027</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <description>Lack of Assurance of Sterility: complaints have been received related to potential leaks from small perforations in the print area on the primary bag in the affected lots.</description>
-  </item>
-  <item>
-    <title>Cefadroxil, 500 mg capsules, 20 count, Rx only, Manufactured By: Lupin Limited Manideep, India; Relabeled by: Proficient Rx LP, Thousand Oak</title>
-    <link>https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts</link>
-    <guid isPermaLink="false">fda-drugs-D-0217-2027</guid>
     <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     <description>CGMP Deviations</description>
   </item>
